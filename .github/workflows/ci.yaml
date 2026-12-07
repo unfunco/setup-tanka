@@ -41,12 +41,12 @@ jobs:
         GH_TOKEN: ${{ github.token }}
         TAG_NAME: ${{ needs.release.outputs.tag-name }}
       run: |
-        if [[ ! "${TAG_NAME}" =~ ^(v[0-9]+)\.[0-9]+\.[0-9]+$ ]]; then
+        if [[ ! "${TAG_NAME}" =~ ^([0-9]+)\.[0-9]+\.[0-9]+$ ]]; then
           echo "Skipping, ${TAG_NAME} is not a stable release."
           exit 0
         fi
 
-        major="${BASH_REMATCH[1]}"
+        major="v${BASH_REMATCH[1]}"
         if gh api "repos/${GITHUB_REPOSITORY}/git/ref/tags/${major}" --silent 2>/dev/null; then
           gh api "repos/${GITHUB_REPOSITORY}/git/refs/tags/${major}" \
             --method PATCH --silent --raw-field "sha=${GITHUB_SHA}" --field force=true
