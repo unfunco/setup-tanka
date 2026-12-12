@@ -1,5 +1,28 @@
 # Changelog
 
+## [1.0.1](https://github.com/unfunco/setup-tanka/compare/1.0.0...1.0.1) (2026-12-12)
+
+
+### 🐛 Bug fixes
+
+* Use unprefixed semver release tags ([#53](https://github.com/unfunco/setup-tanka/issues/53)) ([afca108](https://github.com/unfunco/setup-tanka/commit/afca108b5ba796dd2491616fecd37bed669e9e9c))
+
+
+### ⚙️ Continuous integration
+
+* Label PRs on pull_request instead of pull_request_target ([#54](https://github.com/unfunco/setup-tanka/issues/54)) ([bf1f0a0](https://github.com/unfunco/setup-tanka/commit/bf1f0a0553a8b30408e898c0b07b258ecdb78869))
+
+
+### 🧹 Miscellaneous
+
+* Bump @types/node from 26.6.6 to 26.6.11 ([#52](https://github.com/unfunco/setup-tanka/issues/52)) ([00cabb8](https://github.com/unfunco/setup-tanka/commit/00cabb8aaa228283c01368c7e384f7ee7d4f1d6d))
+* Bump prettier from 3.9.10 to 3.10.1 ([#43](https://github.com/unfunco/setup-tanka/issues/43)) ([b3e1544](https://github.com/unfunco/setup-tanka/commit/b3e154406c49b19cd6153a67715c7421e9aaf080))
+* Bump rolldown from 1.3.1 to 1.3.2 ([#44](https://github.com/unfunco/setup-tanka/issues/44)) ([f6b32b7](https://github.com/unfunco/setup-tanka/commit/f6b32b74abd9eb7be5b6a730c2f3616595ce7309))
+* Bump rolldown from 1.3.2 to 1.3.4 ([#50](https://github.com/unfunco/setup-tanka/issues/50)) ([294a9d2](https://github.com/unfunco/setup-tanka/commit/294a9d2860ebc1600fd1b9f00862dfae15340944))
+* Bump semver from 7.8.5 to 7.8.6 ([#41](https://github.com/unfunco/setup-tanka/issues/41)) ([cdc2f25](https://github.com/unfunco/setup-tanka/commit/cdc2f2501adca46aed823ec31192d64a8bc8fd06))
+* Bump vitest from 5.1.0 to 5.1.2 ([#51](https://github.com/unfunco/setup-tanka/issues/51)) ([576741c](https://github.com/unfunco/setup-tanka/commit/576741c8120a7fbefce8dac5b471419370d4eea1))
+* Standardise changelog emoji sections ([#45](https://github.com/unfunco/setup-tanka/issues/45)) ([f4022b0](https://github.com/unfunco/setup-tanka/commit/f4022b03169949a1c56c29d1ddf908cf2489818a))
+
 ## 1.0.0 (2026-11-14)
 
 
