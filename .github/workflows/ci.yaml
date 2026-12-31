@@ -26,7 +26,7 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
-    uses: unfunco/meta/.github/workflows/release-please.yaml@b40ef8e1b220c86892199cb32e2d65d392e74e34 # v0.4.1
+    uses: unfunco/meta/.github/workflows/release-please.yaml@1b097073997953ca803d200e2c31a929eda3c6cd # v0.4.2
 
   tag:
     name: Tag?
