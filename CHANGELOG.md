@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.0.2](https://github.com/unfunco/setup-tanka/compare/1.0.1...1.0.2) (2027-01-01)
+
+
+### ⚙️ Continuous integration
+
+* Standardise Dependabot configuration ([#65](https://github.com/unfunco/setup-tanka/issues/65)) ([2aae102](https://github.com/unfunco/setup-tanka/commit/2aae1021494f67afa37dee25b632a3b8a85fed65))
+
+
+### 🧹 Miscellaneous
+
+* Bump rolldown from 1.5.1 to 1.6.0 ([#66](https://github.com/unfunco/setup-tanka/issues/66)) ([e080f5a](https://github.com/unfunco/setup-tanka/commit/e080f5ac59de0490d728fcfbf5a6e6a916f0d8a7))
+* Upgrade unfunco/meta workflows to v0.4.2 ([#63](https://github.com/unfunco/setup-tanka/issues/63)) ([4ce02f6](https://github.com/unfunco/setup-tanka/commit/4ce02f62dac1ed0c1c51fe7672ba69c3652bd3f7))
+
 ## [1.0.1](https://github.com/unfunco/setup-tanka/compare/1.0.0...1.0.1) (2026-12-31)
 
 
