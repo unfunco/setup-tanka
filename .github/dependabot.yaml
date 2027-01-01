@@ -2,6 +2,8 @@ version: 2
 
 updates:
 - package-ecosystem: github-actions
+  assignees:
+  - unfunco
   commit-message:
     prefix: chore
     prefix-development: chore
@@ -17,6 +19,8 @@ updates:
     day: monday
     interval: weekly
 - package-ecosystem: npm
+  assignees:
+  - unfunco
   commit-message:
     prefix: chore
     prefix-development: chore
